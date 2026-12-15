@@ -118,22 +118,17 @@ export function buildBrandingPlaceholdersFromTree(
 
 export function buildPortfolioCatalog(
   driveItems: DrivePortfolioItem[],
-  folderTree: DriveFolderNode[] = []
+  _folderTree: DriveFolderNode[] = []
 ): PortfolioDisplayItem[] {
   const fromDrive = driveItems
     .map(driveItemToDisplay)
-    .filter((item): item is PortfolioDisplayItem => item !== null);
-
-  const brandingTitles = new Set(
-    fromDrive.filter((i) => i.driveRoot === 'Branding').map((i) => i.title.toLowerCase())
-  );
-
-  const brandingPlaceholders = buildBrandingPlaceholdersFromTree(folderTree).filter(
-    (p) => !brandingTitles.has(p.title.toLowerCase())
-  );
+    .filter(
+      (item): item is PortfolioDisplayItem =>
+        item !== null && Boolean(item.thumbnailUrl || item.driveFileId)
+    );
 
   const websites = websitePortfolio.map(websiteToDisplay);
-  return [...fromDrive, ...brandingPlaceholders, ...websites];
+  return [...fromDrive, ...websites];
 }
 
 /** Brand/client subfolders for one Drive root only (avoids cross-folder name collisions). */

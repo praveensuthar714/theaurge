@@ -65,20 +65,18 @@ export function PortfolioThumbnail({
 
   const cinematicImg =
     variant === 'cinematic'
-      ? 'opacity-85 group-hover:opacity-100'
+      ? 'opacity-100'
       : '';
 
   return (
-    <div className={`relative h-full w-full overflow-hidden bg-[#0A0A0A] ${className}`}>
+    <div className={`relative h-full w-full overflow-hidden ${className}`}>
       {/* Loading skeleton */}
-      <div
-        className={`absolute inset-0 z-[1] bg-gradient-to-br from-white/[0.04] via-[#111] to-black transition-opacity duration-500 ${
-          loaded ? 'pointer-events-none opacity-0' : 'opacity-100'
-        }`}
-        aria-hidden
-      >
-        <div className="absolute inset-0 animate-pulse bg-white/[0.04]" />
-      </div>
+      {!loaded && (
+        <div
+          className="pointer-events-none absolute inset-0 z-[1] bg-white/[0.04] animate-pulse"
+          aria-hidden
+        />
+      )}
 
       <img
         key={src}

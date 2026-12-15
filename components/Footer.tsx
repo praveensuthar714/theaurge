@@ -112,9 +112,13 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-3">
              <h4 className="text-white/20 text-[10px] font-bold uppercase tracking-[0.3em] mb-8">Contact</h4>
              <div className="space-y-6">
-               <a href="mailto:hello@theaurge.com" className="text-white group block">
+               <a href="mailto:support@theaurge.com" className="text-white group block">
                   <span className="text-white/40 block text-[10px] uppercase mb-1">Email</span>
-                  <span className="text-[16px] group-hover:text-[#E6FF00] transition-colors underline underline-offset-4 decoration-white/10">hello@theaurge.com</span>
+                  <span className="text-[16px] group-hover:text-[#E6FF00] transition-colors underline underline-offset-4 decoration-white/10">support@theaurge.com</span>
+               </a>
+               <a href="tel:+918530672505" className="text-white group block">
+                  <span className="text-white/40 block text-[10px] uppercase mb-1">Phone</span>
+                  <span className="text-[16px] group-hover:text-[#E6FF00] transition-colors underline underline-offset-4 decoration-white/10">+91 85306 72505</span>
                </a>
                <div className="flex items-center gap-4">
                   {footerData.social.map((social, i) => (
@@ -131,12 +135,17 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="lg:col-span-3 lg:text-right flex flex-col items-start lg:items-end">
-             <h4 className="text-white/20 text-[10px] font-bold uppercase tracking-[0.3em] mb-8">Location</h4>
-             <p className="text-white/40 text-[14px] leading-relaxed">
-               Maharashtra, India <br />
-               Global Operations Hub <br />
-               Remote First Studio.
-             </p>
+             <h4 className="text-white/20 text-[10px] font-bold uppercase tracking-[0.3em] mb-8">Offices</h4>
+             <div className="space-y-4 text-white/50 text-[13px] leading-relaxed">
+               <div>
+                 <span className="text-white/80 font-semibold block text-[11px] uppercase tracking-wider mb-1">Pune</span>
+                 <p>The Aurge, WeWork, Futura, Magarpatta Rd, Kirtane Baugh, Hadapsar, Pune, Maharashtra 411028</p>
+               </div>
+               <div>
+                 <span className="text-white/80 font-semibold block text-[11px] uppercase tracking-wider mb-1">Kolhapur</span>
+                 <p>The Aurge, Vishwatara Appt, near RBL Bank, above Jumping Joy, 9th Lane, Rajarampuri, Kolhapur</p>
+               </div>
+             </div>
           </div>
         </div>
 

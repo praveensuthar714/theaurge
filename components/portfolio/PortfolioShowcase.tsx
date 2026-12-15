@@ -121,6 +121,129 @@ function PortfolioGrid({
   );
 }
 
+const SOCIAL_MEDIA_BRANDS = [
+  {
+    key: 'Brixton',
+    label: 'Brixton',
+    preferredIds: ['b54c1b1ee769f069', '749617b7ec0cd355', '29b451b349e2769e', '76f68c9559404b23'],
+  },
+  {
+    key: 'Heera Panna',
+    label: 'Heera Panna Sales',
+    preferredIds: ['48f8bdf1af546d6c', 'f16a330a8aa8d8b3', '8f2816e2ea4c385a', '0a2db4f54070b0c3'],
+  },
+  {
+    key: 'Nisarg',
+    label: 'Nisarg Resort',
+    preferredIds: ['2c8eb88039e59bbc', '0666aeedab8d97b0', 'fb14a71e5739afb6', '71574493941c9fed'],
+  },
+  {
+    key: 'Yamaha',
+    label: 'Yamaha',
+    preferredIds: ['528fdb2b3d858dac', 'f51847bb92b0d049', '682b7b91b3e2fffd', '1196876a190d445f'],
+  },
+  {
+    key: 'Royal Enfield',
+    label: 'Royal Enfield',
+    preferredIds: ['a3f58d92e86537ea', '98eb0b8756df75ac', '8d60502b2eec3cc5', 'ebefbf30b4647431'],
+  },
+  {
+    key: 'Nourishing Farms',
+    label: 'Nourishing Farms',
+    preferredIds: ['001fe93decc4e96e', 'bbf741b00484b51d', '4c7594e4ed10e592', 'b076655580b6e808'],
+  },
+] as const;
+
+function SocialMediaBrandGrid({
+  items,
+  setLightbox,
+}: {
+  items: PortfolioDisplayItem[];
+  setLightbox: (item: PortfolioDisplayItem) => void;
+}) {
+  const brandGroups = useMemo(() => {
+    const videosOnly = items.filter(
+      (item) => item.driveRoot === 'Social Media' && item.mediaType === 'video'
+    );
+
+    return SOCIAL_MEDIA_BRANDS.map((brand) => {
+      const allBrandVideos = videosOnly.filter(
+        (item) => (item.subCategory || '').toLowerCase() === brand.key.toLowerCase()
+      );
+      const preferred = brand.preferredIds
+        .map((id) => allBrandVideos.find((v) => v.id === id))
+        .filter((v): v is PortfolioDisplayItem => Boolean(v));
+      const rest = allBrandVideos.filter(
+        (v) => !brand.preferredIds.includes(v.id as never)
+      );
+      return {
+        ...brand,
+        videos: [...preferred, ...rest].slice(0, 4),
+      };
+    }).filter((g) => g.videos.length > 0);
+  }, [items]);
+
+  if (brandGroups.length === 0) {
+    return (
+      <p className="py-20 text-center text-sm uppercase tracking-[0.25em] text-white/30">
+        No social media videos available
+      </p>
+    );
+  }
+
+  return (
+    <div className="space-y-14">
+      {brandGroups.map((group) => (
+        <div key={group.key} className="space-y-5">
+          <div className="flex items-center justify-between border-b border-white/10 pb-3">
+            <h3 className="text-xl font-semibold tracking-tight text-white md:text-2xl">
+              {group.label}
+            </h3>
+            <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-accent">
+              {group.videos.length} Videos
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {group.videos.map((item) => (
+              <motion.article
+                layout
+                key={item.id}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.25 }}
+                className="group"
+              >
+                <button
+                  type="button"
+                  onClick={() => setLightbox(item)}
+                  className="relative block w-full overflow-hidden rounded-2xl bg-black text-left ring-1 ring-white/10 transition-all duration-500 hover:ring-accent/35 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/60"
+                >
+                  <div className="relative aspect-[4/5] w-full overflow-hidden">
+                    <PortfolioCardMedia item={item} />
+
+                    <div className="absolute inset-x-0 bottom-0 z-10 p-4">
+                      <p className="mb-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-accent">
+                        {group.label}
+                      </p>
+                      <h4 className="line-clamp-2 text-sm font-semibold leading-snug text-white md:text-base">
+                        {item.title}
+                      </h4>
+                    </div>
+                    <div className="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-black/50 opacity-0 backdrop-blur-md transition-opacity group-hover:opacity-100">
+                      <ArrowUpRight className="h-4 w-4 text-accent" />
+                    </div>
+                  </div>
+                </button>
+              </motion.article>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 const PORTFOLIO_STICKY_SCROLL_OFFSET = 152;
 
 function scrollToPortfolioGrid(anchor: HTMLElement | null) {
@@ -195,8 +318,8 @@ export function PortfolioShowcase({
   const isFeatured = mode === 'featured';
   const itemsPerPage = isFeatured ? 6 : 12;
 
-  const [activeTab, setActiveTab] = useState<PortfolioDriveTabId>('all');
-  const [activeSub, setActiveSub] = useState('');
+  const [activeTab, setActiveTab] = useState<PortfolioDriveTabId>('video-production');
+  const [activeSub, setActiveSub] = useState<string>(PORTFOLIO_DRIVE_TABS[0].subcategories[0] ?? '');
   const [currentPage, setCurrentPage] = useState(1);
   const [lightbox, setLightbox] = useState<PortfolioDisplayItem | null>(null);
   const gridScrollRef = useRef<HTMLDivElement>(null);
@@ -217,9 +340,7 @@ export function PortfolioShowcase({
     });
 
     // 1. Filter by category
-    if (activeTab !== 'all') {
-      pool = pool.filter((i) => i.newCategoryId === activeTab);
-    }
+    pool = pool.filter((i) => i.newCategoryId === activeTab);
 
     // 2. Filter by subcategory (if activeSub is set)
     if (activeSub) {
@@ -237,12 +358,20 @@ export function PortfolioShowcase({
     return interleavePortfolioItems(filtered, seed);
   }, [filtered, activeTab, activeSub, isFeatured]);
 
+  const isSocialMediaView =
+    activeTab === 'marketing' && activeSub.toLowerCase() === 'social media marketing';
+
   const displayItems = useMemo(() => {
+    if (isSocialMediaView) {
+      return orderedPool.filter(
+        (item) => item.driveRoot === 'Social Media' && item.mediaType === 'video'
+      );
+    }
     if (isFeatured) {
       return pickFeaturedItems(orderedPool, featuredLimit);
     }
     return orderedPool;
-  }, [orderedPool, isFeatured, featuredLimit]);
+  }, [orderedPool, isFeatured, featuredLimit, isSocialMediaView]);
 
   const totalPages = Math.max(1, Math.ceil(displayItems.length / itemsPerPage));
   const pageItems = displayItems.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage);
@@ -326,14 +455,18 @@ export function PortfolioShowcase({
 
         {/* Portfolio Grid Layout without Sidebar */}
         <div ref={gridScrollRef} className="mt-8 w-full scroll-mt-[152px] lg:mt-12">
-          <PortfolioGrid
-            pageItems={pageItems}
-            setLightbox={setLightbox}
-            currentPage={currentPage}
-            totalPages={totalPages}
-            filteredLength={displayItems.length}
-            onPage={handlePageChange}
-          />
+          {isSocialMediaView ? (
+            <SocialMediaBrandGrid items={displayItems} setLightbox={setLightbox} />
+          ) : (
+            <PortfolioGrid
+              pageItems={pageItems}
+              setLightbox={setLightbox}
+              currentPage={currentPage}
+              totalPages={totalPages}
+              filteredLength={displayItems.length}
+              onPage={handlePageChange}
+            />
+          )}
         </div>
 
         {(showViewAllLink || isFeatured) && (

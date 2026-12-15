@@ -58,7 +58,7 @@ export default function ContactPage() {
                             </div>
                             <div className="flex flex-col gap-3">
                                <label className="text-[11px] uppercase font-bold tracking-[0.2em] text-white/70">Phone Number</label>
-                               <input type="tel" placeholder="+91 00000 00000" className="bg-white/5 border border-white/10 px-6 py-4 text-white text-[16px] focus:border-[#E6FF00] focus:outline-none transition-all placeholder:text-white/30" />
+                               <input type="tel" placeholder="+91 85306 72505" className="bg-white/5 border border-white/10 px-6 py-4 text-white text-[16px] focus:border-[#E6FF00] focus:outline-none transition-all placeholder:text-white/30" />
                             </div>
                          </div>
                       </div>
@@ -98,22 +98,37 @@ export default function ContactPage() {
                <div className="flex flex-col gap-4">
                   <span className="subtitle-premium">Direct Sync</span>
                   <div className="flex flex-col gap-8">
-                     <div className="flex gap-6 group cursor-pointer">
-                        <div className="w-12 h-12 rounded-none border border-white/10 flex items-center justify-center text-white/10 group-hover:bg-accent group-hover:text-black transition-all">
+                     <a href="mailto:support@theaurge.com" className="flex gap-6 group cursor-pointer">
+                        <div className="w-12 h-12 rounded-none border border-white/10 flex items-center justify-center text-white/40 group-hover:bg-accent group-hover:text-black transition-all shrink-0">
                            <Mail className="w-5 h-5" />
                         </div>
                         <div>
-                           <span className="text-white/20 text-[9px] uppercase tracking-widest block mb-1">Electronic Mail</span>
-                           <span className="text-white text-[16px] font-medium tracking-tight">hello@theaurge.com</span>
+                           <span className="text-white/40 text-[9px] uppercase tracking-widest block mb-1">Electronic Mail</span>
+                           <span className="text-white text-[16px] font-medium tracking-tight group-hover:text-[#E6FF00] transition-colors">support@theaurge.com</span>
                         </div>
-                     </div>
-                     <div className="flex gap-6 group cursor-pointer">
-                        <div className="w-12 h-12 rounded-none border border-white/10 flex items-center justify-center text-white/10 group-hover:bg-accent group-hover:text-black transition-all">
-                           <MapPin className="w-5 h-5" />
+                     </a>
+                     <a href="tel:+918530672505" className="flex gap-6 group cursor-pointer">
+                        <div className="w-12 h-12 rounded-none border border-white/10 flex items-center justify-center text-white/40 group-hover:bg-accent group-hover:text-black transition-all shrink-0">
+                           <Phone className="w-5 h-5" />
                         </div>
                         <div>
-                           <span className="text-white/20 text-[9px] uppercase tracking-widest block mb-1">Global HQ</span>
-                           <span className="text-white text-[16px] font-medium tracking-tight">Maharashtra, India</span>
+                           <span className="text-white/40 text-[9px] uppercase tracking-widest block mb-1">Phone</span>
+                           <span className="text-white text-[16px] font-medium tracking-tight group-hover:text-[#E6FF00] transition-colors">+91 85306 72505</span>
+                        </div>
+                     </a>
+                     <div className="flex gap-6 group">
+                        <div className="w-12 h-12 rounded-none border border-white/10 flex items-center justify-center text-white/40 shrink-0">
+                           <MapPin className="w-5 h-5" />
+                        </div>
+                        <div className="space-y-4">
+                           <div>
+                              <span className="text-white/40 text-[9px] uppercase tracking-widest block mb-1">Pune Office</span>
+                              <span className="text-white/90 text-[14px] leading-relaxed block">The Aurge, WeWork, Futura, Magarpatta Rd, Kirtane Baugh, Hadapsar, Pune, Maharashtra 411028</span>
+                           </div>
+                           <div>
+                              <span className="text-white/40 text-[9px] uppercase tracking-widest block mb-1">Kolhapur Office</span>
+                              <span className="text-white/90 text-[14px] leading-relaxed block">The Aurge, Vishwatara Appt, near RBL Bank, above Jumping Joy, 9th Lane, Rajarampuri, Kolhapur</span>
+                           </div>
                         </div>
                      </div>
                   </div>

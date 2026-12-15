@@ -2,16 +2,6 @@
 
 export const PORTFOLIO_DRIVE_TABS = [
   {
-    id: 'all',
-    label: 'ALL',
-    subcategories: [] as string[],
-  },
-  {
-    id: 'films',
-    label: 'FILMS',
-    subcategories: ['Short Films', 'Feature Films'] as string[],
-  },
-  {
     id: 'video-production',
     label: 'VIDEO PRODUCTION',
     subcategories: ['TV Commercial', 'Documentries', 'Brand Promotion', 'Political'] as string[],
@@ -30,11 +20,6 @@ export const PORTFOLIO_DRIVE_TABS = [
     id: 'website',
     label: 'WEBSITE',
     subcategories: [] as string[],
-  },
-  {
-    id: 'events',
-    label: 'EVENTS',
-    subcategories: ['Stand ups', 'Plays', 'Community', 'Booklates'] as string[],
   },
 ] as const;
 
@@ -70,15 +55,15 @@ export function mapItemToCategory(item: {
   const subFolder = (item.categoryPath && item.categoryPath[1]) || '';
   const titleLower = item.title.toLowerCase();
 
-  // 1. FILMS & RELATED BOOKLATES
+  // 1. DOCUMENTARIES & RELATED BOOKLATES (KKLS / KKLIS)
   if (root === 'Documentries' && subFolder === 'KKLS') {
     if (titleLower.includes('book') || titleLower.includes('script') || titleLower.includes('draft')) {
       return { categoryId: 'design', subcategory: 'Booklates Design' };
     }
-    if (titleLower.includes('jath')) {
-      return { categoryId: 'video-production', subcategory: 'Documentries' };
-    }
-    return { categoryId: 'films', subcategory: 'Short Films' };
+    return { categoryId: 'video-production', subcategory: 'Documentries' };
+  }
+  if (titleLower.includes('kklis')) {
+    return { categoryId: 'video-production', subcategory: 'Documentries' };
   }
 
   // 2. VIDEO PRODUCTION & BRAND PROMOTION
@@ -134,12 +119,9 @@ export function mapItemToCategory(item: {
     return { categoryId: 'marketing', subcategory: 'Social Media Marketing' };
   }
 
-  // 5. PHOTOGRAPHY mapping
+  // 5. PHOTOGRAPHY mapping (kept out of Social Media Marketing)
   if (root === 'Photography') {
-    if (subFolder === 'Interior') {
-      return { categoryId: 'design', subcategory: 'Branding Identity Design' };
-    }
-    return { categoryId: 'marketing', subcategory: 'Social Media Marketing' };
+    return { categoryId: 'marketing', subcategory: 'Photography' };
   }
 
   // Fallback
@@ -161,6 +143,5 @@ export const SERVICE_CATEGORIES = [
   { id: 'design', name: 'Design' },
   { id: 'website', name: 'Website' },
   { id: 'marketing', name: 'Marketing' },
-  { id: 'events', name: 'Events' },
 ] as const;
 export type ServiceCategoryName = (typeof SERVICE_CATEGORIES)[number]['name'];

@@ -41,7 +41,7 @@ export function PortfolioCardMedia({ item }: PortfolioCardMediaProps) {
   }
 
   return (
-    <div ref={ref} className="absolute inset-0 bg-black">
+    <div ref={ref} className="absolute inset-0">
       {inView ? (
         <PortfolioThumbnail
           item={{
@@ -55,7 +55,7 @@ export function PortfolioCardMedia({ item }: PortfolioCardMediaProps) {
           variant="default"
           lazy
           showPlayIcon={item.kind === 'drive' && isVideoMime(item.mimeType)}
-          imageClassName="scale-105 opacity-90 group-hover:scale-110 group-hover:opacity-100 transition-all duration-[1.2s]"
+          imageClassName="scale-105 opacity-100 group-hover:scale-110 transition-all duration-[1.2s]"
         />
       ) : (
         <MediaLoadingShimmer />

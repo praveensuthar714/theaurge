@@ -73,6 +73,18 @@ export const WorldMapSection = () => {
                {
                  start: { lat: 20.59, lng: 78.96 },
                  end: { lat: -33.86, lng: 151.20, label: "Sydney" }
+               },
+               {
+                 start: { lat: 20.59, lng: 78.96 },
+                 end: { lat: 43.65, lng: -79.38, label: "Toronto" }
+               },
+               {
+                 start: { lat: 20.59, lng: 78.96 },
+                 end: { lat: 52.52, lng: 13.40, label: "Berlin" }
+               },
+               {
+                 start: { lat: 20.59, lng: 78.96 },
+                 end: { lat: 1.35, lng: 103.82, label: "Singapore" }
                }
              ]}
            />

@@ -37,27 +37,27 @@ const allBrands = validBrandIds.map(id => {
 
 export const TrustedBrands: React.FC = () => {
   return (
-    <section className="pt-24 md:pt-32 pb-0 relative z-10 bg-black">
-      <div className="section-container text-center mb-16">
-        <span className="subtitle-premium">
-          RECOGNITION
-        </span>
-        <h2 className="h-lg mb-6">
+    <section className="pt-14 md:pt-20 pb-8 relative z-10 bg-black px-4 md:px-10">
+      <div className="max-w-5xl mx-auto text-center mb-8">
+        <h2 className="text-xl sm:text-2xl md:text-[28px] font-medium tracking-tight text-white">
           Trusted by Global Leaders
         </h2>
-        <p className="body-text max-w-xl mx-auto">
-          We collaborate with technology leaders and creative agencies to engineer cinematic brand experiences.
-        </p>
       </div>
 
-      <div className="w-full border-y border-white/[0.05] bg-white/[0.01] py-8 backdrop-blur-sm">
+      <div className="max-w-5xl mx-auto rounded-full border border-white/10 bg-[#0b0b0e] overflow-hidden shadow-[0_10px_40px_rgba(0,0,0,0.6)]">
         <PerspectiveMarquee
           images={allBrands}
-          logoHeight={45}
-          logoMaxWidth={130}
-          gap={96}
-          fadeColor="#000000"
+          logoHeight={38}
+          logoMaxWidth={120}
+          gap={0}
+          fadeColor="#0b0b0e"
           background="transparent"
+          duration={24}
+        />
+      </div>
+    </section>
+  );
+};
           duration={25}
           className="flex items-center"
         />

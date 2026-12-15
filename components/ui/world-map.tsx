@@ -37,7 +37,7 @@ export function WorldMap({
     if (!dots || dots.length === 0) return;
     
     const interval = setInterval(() => {
-      setActiveDestination((prev) => (prev + 1) % (dots.length - 1));
+      setActiveDestination((prev) => (prev + 1) % dots.length);
     }, 3000);
     
     return () => clearInterval(interval);
@@ -114,7 +114,7 @@ export function WorldMap({
                 
                 // Also highlight the current destination
                 if (dots.length === 0) return false;
-                const destinationCountry = dots[activeDestination + 1];
+                const destinationCountry = dots[activeDestination];
                 if (!destinationCountry) return false;
                 
                 const countryNames: { [key: number]: string[] } = {
@@ -123,6 +123,9 @@ export function WorldMap({
                   2: ["United Arab Emirates"], // Dubai
                   3: ["Japan"], // Tokyo
                   4: ["Australia"], // Sydney
+                  5: ["Canada"], // Toronto
+                  6: ["Germany"], // Berlin
+                  7: ["Singapore"], // Singapore
                 };
                 
                 const activeCountryNames = countryNames[activeDestination];

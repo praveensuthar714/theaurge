@@ -56,7 +56,7 @@ export interface DrivePortfolioSchema {
 const PORTFOLIO_JSON_PATH = path.join(process.cwd(), 'public', 'portfolio.json');
 
 function isValidUrl(url: unknown): boolean {
-  return typeof url === 'string' && /^(https?:)?\/\//.test(url);
+  return typeof url === 'string' && /^(\/|https?:\/\/)/.test(url);
 }
 
 export async function getPortfolioCatalog(): Promise<DrivePortfolioSchema> {
@@ -65,7 +65,7 @@ export async function getPortfolioCatalog(): Promise<DrivePortfolioSchema> {
     const portfolio = JSON.parse(raw) as DrivePortfolioSchema;
 
     const totalItems = Array.isArray(portfolio.items) ? portfolio.items.length : 0;
-    const totalCategories = Array.isArray(portfolio.folderTree) && portfolio.folderTree[0]?.children ? portfolio.folderTree[0].children.length : 0;
+    const totalCategories = Array.isArray(portfolio.folderTree) ? (portfolio.folderTree[0]?.childFolderIds?.length ?? 0) : 0;
     const invalidThumbnails = portfolio.items.filter(item => !isValidUrl(item.thumbnailUrl));
     const invalidPreviewUrls = portfolio.items.filter(item => !isValidUrl(item.previewUrl));
     const missingThumbnails = portfolio.items.filter(item => !item.thumbnailUrl || item.thumbnailUrl.trim() === '');

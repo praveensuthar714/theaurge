@@ -13035,6 +13035,394 @@
       "orderIndex": 381,
       "industry": null,
       "campaign": null
+    },
+    {
+      "id": "movie-trailer-1lSPz3Eu",
+      "title": "Movie Trailer",
+      "slug": "movie-trailer-documentary",
+      "originalFilename": "Movie Trailer.mp4",
+      "categoryPath": [
+        "Documentries"
+      ],
+      "parentFolder": "Documentries",
+      "nestedFolderPath": "Documentries",
+      "driveFileId": "1lSPz3EuAMvLA_Mf7QGGQFskbIJt1nJvw",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1lSPz3EuAMvLA_Mf7QGGQFskbIJt1nJvw&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1lSPz3EuAMvLA_Mf7QGGQFskbIJt1nJvw",
+      "previewUrl": "https://drive.google.com/file/d/1lSPz3EuAMvLA_Mf7QGGQFskbIJt1nJvw/preview",
+      "mimeType": "video/mp4",
+      "createdTime": "2026-12-14T23:35:55.627Z",
+      "modifiedTime": "2026-12-14T23:35:55.628Z",
+      "tags": [
+        "movie",
+        "trailer",
+        "documentries",
+        "documentary"
+      ],
+      "description": null,
+      "orderIndex": 381,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "logo-1Vkx7v7S",
+      "title": "Logo Design 1",
+      "slug": "logo-design-1-1Vkx7v",
+      "originalFilename": "Logo Design 1.png",
+      "categoryPath": [
+        "Branding"
+      ],
+      "parentFolder": "Branding",
+      "nestedFolderPath": "Branding",
+      "driveFileId": "1Vkx7v7SlTQpompMmEokY8jOv3YL__qQp",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Vkx7v7SlTQpompMmEokY8jOv3YL__qQp&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1Vkx7v7SlTQpompMmEokY8jOv3YL__qQp",
+      "previewUrl": "https://drive.google.com/file/d/1Vkx7v7SlTQpompMmEokY8jOv3YL__qQp/preview",
+      "mimeType": "image/png",
+      "createdTime": "2026-12-14T23:38:47.160Z",
+      "modifiedTime": "2026-12-14T23:38:47.162Z",
+      "tags": [
+        "logo",
+        "branding",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 382,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "logo-1tfMA6F2",
+      "title": "Logo Design 2",
+      "slug": "logo-design-2-1tfMA6",
+      "originalFilename": "Logo Design 2.png",
+      "categoryPath": [
+        "Branding"
+      ],
+      "parentFolder": "Branding",
+      "nestedFolderPath": "Branding",
+      "driveFileId": "1tfMA6F2_LV1dbaU7ew6sc1IOP_VCeNZd",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1tfMA6F2_LV1dbaU7ew6sc1IOP_VCeNZd&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1tfMA6F2_LV1dbaU7ew6sc1IOP_VCeNZd",
+      "previewUrl": "https://drive.google.com/file/d/1tfMA6F2_LV1dbaU7ew6sc1IOP_VCeNZd/preview",
+      "mimeType": "image/png",
+      "createdTime": "2026-12-14T23:38:47.162Z",
+      "modifiedTime": "2026-12-14T23:38:47.162Z",
+      "tags": [
+        "logo",
+        "branding",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 383,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "logo-1Nbiw-jW",
+      "title": "Logo Design 3",
+      "slug": "logo-design-3-1Nbiw-",
+      "originalFilename": "Logo Design 3.png",
+      "categoryPath": [
+        "Branding"
+      ],
+      "parentFolder": "Branding",
+      "nestedFolderPath": "Branding",
+      "driveFileId": "1Nbiw-jWflY1NdFBtS9KWE0rJn8P3H5I0",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Nbiw-jWflY1NdFBtS9KWE0rJn8P3H5I0&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1Nbiw-jWflY1NdFBtS9KWE0rJn8P3H5I0",
+      "previewUrl": "https://drive.google.com/file/d/1Nbiw-jWflY1NdFBtS9KWE0rJn8P3H5I0/preview",
+      "mimeType": "image/png",
+      "createdTime": "2026-12-14T23:38:47.163Z",
+      "modifiedTime": "2026-12-14T23:38:47.163Z",
+      "tags": [
+        "logo",
+        "branding",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 384,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "brochure-1lxmZ8pr",
+      "title": "Brochure Design",
+      "slug": "brochure-design-1lxmZ8",
+      "originalFilename": "Brochure Design.pdf",
+      "categoryPath": [
+        "Branding"
+      ],
+      "parentFolder": "Branding",
+      "nestedFolderPath": "Branding",
+      "driveFileId": "1lxmZ8prhwF5_zLmyxV-Z6JbQUJXI_xer",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1lxmZ8prhwF5_zLmyxV-Z6JbQUJXI_xer&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1lxmZ8prhwF5_zLmyxV-Z6JbQUJXI_xer",
+      "previewUrl": "https://drive.google.com/file/d/1lxmZ8prhwF5_zLmyxV-Z6JbQUJXI_xer/preview",
+      "mimeType": "application/pdf",
+      "createdTime": "2026-12-14T23:39:51.223Z",
+      "modifiedTime": "2026-12-14T23:39:51.225Z",
+      "tags": [
+        "brochure",
+        "branding",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 385,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "branding-1tykP31W",
+      "title": "Brand Identity Showcase",
+      "slug": "brand-identity-showcase-1tykP3",
+      "originalFilename": "Brand Identity Showcase.pdf",
+      "categoryPath": [
+        "Branding"
+      ],
+      "parentFolder": "Branding",
+      "nestedFolderPath": "Branding",
+      "driveFileId": "1tykP31W3nCB9yeD4tqpKk1DI43phPBBr",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1tykP31W3nCB9yeD4tqpKk1DI43phPBBr&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1tykP31W3nCB9yeD4tqpKk1DI43phPBBr",
+      "previewUrl": "https://drive.google.com/file/d/1tykP31W3nCB9yeD4tqpKk1DI43phPBBr/preview",
+      "mimeType": "application/pdf",
+      "createdTime": "2026-12-14T23:40:25.180Z",
+      "modifiedTime": "2026-12-14T23:40:25.181Z",
+      "tags": [
+        "branding",
+        "identity",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 386,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "branding-1SI2d8iK",
+      "title": "Brand Identity System 1",
+      "slug": "brand-identity-system-1-1SI2d8",
+      "originalFilename": "Brand Identity System 1.pdf",
+      "categoryPath": [
+        "Branding",
+        "Brand Identity System 1"
+      ],
+      "parentFolder": "Brand Identity System 1",
+      "nestedFolderPath": "Branding/Brand Identity System 1",
+      "driveFileId": "1SI2d8iKLXO-8UrkjeE5PHZq6M3xXQT-E",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1SI2d8iKLXO-8UrkjeE5PHZq6M3xXQT-E&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1SI2d8iKLXO-8UrkjeE5PHZq6M3xXQT-E",
+      "previewUrl": "https://drive.google.com/file/d/1SI2d8iKLXO-8UrkjeE5PHZq6M3xXQT-E/preview",
+      "mimeType": "application/pdf",
+      "createdTime": "2026-12-14T23:42:33.524Z",
+      "modifiedTime": "2026-12-14T23:42:33.526Z",
+      "tags": [
+        "branding",
+        "identity",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 387,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "branding-14uEjd8s",
+      "title": "Brand Identity System 2",
+      "slug": "brand-identity-system-2-14uEjd",
+      "originalFilename": "Brand Identity System 2.pdf",
+      "categoryPath": [
+        "Branding",
+        "Brand Identity System 2"
+      ],
+      "parentFolder": "Brand Identity System 2",
+      "nestedFolderPath": "Branding/Brand Identity System 2",
+      "driveFileId": "14uEjd8sfxT0Gmm_rQ9cUrfB-jsS0csKr",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=14uEjd8sfxT0Gmm_rQ9cUrfB-jsS0csKr&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=14uEjd8sfxT0Gmm_rQ9cUrfB-jsS0csKr",
+      "previewUrl": "https://drive.google.com/file/d/14uEjd8sfxT0Gmm_rQ9cUrfB-jsS0csKr/preview",
+      "mimeType": "application/pdf",
+      "createdTime": "2026-12-14T23:42:33.526Z",
+      "modifiedTime": "2026-12-14T23:42:33.526Z",
+      "tags": [
+        "branding",
+        "identity",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 388,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "branding-1aTbTnoK",
+      "title": "Brand Identity System 3",
+      "slug": "brand-identity-system-3-1aTbTn",
+      "originalFilename": "Brand Identity System 3.pdf",
+      "categoryPath": [
+        "Branding",
+        "Brand Identity System 3"
+      ],
+      "parentFolder": "Brand Identity System 3",
+      "nestedFolderPath": "Branding/Brand Identity System 3",
+      "driveFileId": "1aTbTnoK1x5PSytCvqzPPUWTVa_dHLUpD",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1aTbTnoK1x5PSytCvqzPPUWTVa_dHLUpD&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1aTbTnoK1x5PSytCvqzPPUWTVa_dHLUpD",
+      "previewUrl": "https://drive.google.com/file/d/1aTbTnoK1x5PSytCvqzPPUWTVa_dHLUpD/preview",
+      "mimeType": "application/pdf",
+      "createdTime": "2026-12-14T23:42:33.526Z",
+      "modifiedTime": "2026-12-14T23:42:33.526Z",
+      "tags": [
+        "branding",
+        "identity",
+        "design"
+      ],
+      "description": null,
+      "orderIndex": 389,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "logo-1XT0ol4e",
+      "title": "Logo Design 4",
+      "slug": "logo-design-4-1xt0ol",
+      "originalFilename": "Logo Design 4.png",
+      "categoryPath": [
+        "Branding"
+      ],
+      "parentFolder": "Branding",
+      "nestedFolderPath": "Branding",
+      "driveFileId": "1XT0ol4e_rtQ1okgtZqwWvg1JsbL-a571",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XT0ol4e_rtQ1okgtZqwWvg1JsbL-a571&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1XT0ol4e_rtQ1okgtZqwWvg1JsbL-a571",
+      "previewUrl": "https://drive.google.com/file/d/1XT0ol4e_rtQ1okgtZqwWvg1JsbL-a571/preview",
+      "mimeType": "image/png",
+      "tags": [
+        "logo",
+        "branding",
+        "design"
+      ],
+      "createdTime": "2026-12-14T23:55:22.979Z",
+      "modifiedTime": "2026-12-14T23:55:22.980Z",
+      "description": null,
+      "orderIndex": 390,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "logo-1G5xahmM",
+      "title": "Logo Design 5",
+      "slug": "logo-design-5-1g5xah",
+      "originalFilename": "Logo Design 5.png",
+      "categoryPath": [
+        "Branding"
+      ],
+      "parentFolder": "Branding",
+      "nestedFolderPath": "Branding",
+      "driveFileId": "1G5xahmMtw5f2JDiAqd6zbKweS1y6hEXJ",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1G5xahmMtw5f2JDiAqd6zbKweS1y6hEXJ&sz=w800",
+      "thumbnailFallback": "https://drive.google.com/uc?export=view&id=1G5xahmMtw5f2JDiAqd6zbKweS1y6hEXJ",
+      "previewUrl": "https://drive.google.com/file/d/1G5xahmMtw5f2JDiAqd6zbKweS1y6hEXJ/preview",
+      "mimeType": "image/png",
+      "tags": [
+        "logo",
+        "branding",
+        "design"
+      ],
+      "createdTime": "2026-12-14T23:55:22.980Z",
+      "modifiedTime": "2026-12-14T23:55:22.980Z",
+      "description": null,
+      "orderIndex": 391,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "local-rotex-brochure",
+      "title": "Rotex Print Brochure",
+      "slug": "rotex-print-brochure",
+      "originalFilename": "Print Brochure Rotex.pdf",
+      "categoryPath": [
+        "Branding",
+        "Rotex"
+      ],
+      "parentFolder": "Rotex",
+      "nestedFolderPath": "Branding/Rotex",
+      "driveFileId": "",
+      "thumbnailUrl": "/portfolio-thumbs/rotex-brochure.png",
+      "thumbnailFallback": "/portfolio-thumbs/rotex-brochure.png",
+      "previewUrl": "/Print Brochure Rotex.pdf",
+      "mimeType": "application/pdf",
+      "tags": [
+        "brochure",
+        "rotex",
+        "branding",
+        "design"
+      ],
+      "createdTime": "2026-12-14T23:55:22.980Z",
+      "modifiedTime": "2026-12-14T23:55:22.980Z",
+      "description": null,
+      "orderIndex": 392,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "local-enso-brand",
+      "title": "ENSO Brand Guidelines",
+      "slug": "enso-brand-guidelines",
+      "originalFilename": "ENSO Brand Guidelines.pdf.pdf",
+      "categoryPath": [
+        "Branding",
+        "ENSO"
+      ],
+      "parentFolder": "ENSO",
+      "nestedFolderPath": "Branding/ENSO",
+      "driveFileId": "",
+      "thumbnailUrl": "/portfolio-thumbs/enso-brand.png",
+      "thumbnailFallback": "/portfolio-thumbs/enso-brand.png",
+      "previewUrl": "/ENSO Brand Guidelines.pdf.pdf",
+      "mimeType": "application/pdf",
+      "tags": [
+        "enso",
+        "brand",
+        "identity",
+        "design"
+      ],
+      "createdTime": "2026-12-14T23:55:22.980Z",
+      "modifiedTime": "2026-12-14T23:55:22.980Z",
+      "description": null,
+      "orderIndex": 393,
+      "industry": null,
+      "campaign": null
+    },
+    {
+      "id": "local-iliana-brand",
+      "title": "ILIANA Brand Identity",
+      "slug": "iliana-brand-identity",
+      "originalFilename": "ILIANA BRANDING.pdf",
+      "categoryPath": [
+        "Branding",
+        "ILIANA"
+      ],
+      "parentFolder": "ILIANA",
+      "nestedFolderPath": "Branding/ILIANA",
+      "driveFileId": "",
+      "thumbnailUrl": "/portfolio-thumbs/iliana-branding.png",
+      "thumbnailFallback": "/portfolio-thumbs/iliana-branding.png",
+      "previewUrl": "/ILIANA BRANDING.pdf",
+      "mimeType": "application/pdf",
+      "tags": [
+        "iliana",
+        "branding",
+        "identity",
+        "design"
+      ],
+      "createdTime": "2026-12-14T23:55:22.981Z",
+      "modifiedTime": "2026-12-14T23:55:22.981Z",
+      "description": null,
+      "orderIndex": 394,
+      "industry": null,
+      "campaign": null
     }
   ]
 }

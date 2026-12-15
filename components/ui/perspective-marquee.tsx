@@ -40,10 +40,13 @@ export function PerspectiveMarquee({
 }: PerspectiveMarqueeProps) {
   // Common style for individual brand item container
   const itemStyle = {
-    height: "100px", // Spacious wrapper height forces react-fast-marquee track to be tall
-    width: "auto",   // Let the wrapper width dynamically fit the actual logo's aspect ratio (fixes uneven spacing!)
-    opacity: 0.35,
-    marginRight: `${gap}px`, // react-fast-marquee layout uses margins for spacing
+    height: "84px",
+    width: "auto",
+    minWidth: "160px",
+    padding: "0 32px",
+    opacity: 0.95,
+    marginRight: `${gap}px`,
+    borderRight: "1px solid rgba(255,255,255,0.08)",
     transition: "opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
     display: "flex",
     alignItems: "center",
@@ -59,14 +62,13 @@ export function PerspectiveMarquee({
       style={{
         position: "relative",
         width: "100%",
-        height: "120px", // Roomy vertical spacing prevents cropped logos when scaled/hovered
+        height: "88px",
         display: "flex",
         alignItems: "center",
         overflow: "hidden",
         background,
-        // Elegant edge fading using native CSS masks (GPU accelerated)
-        maskImage: "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
-        WebkitMaskImage: "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
+        maskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+        WebkitMaskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
       }}
     >
       <Marquee
@@ -82,11 +84,11 @@ export function PerspectiveMarquee({
             className="flex-shrink-0"
             style={itemStyle}
             onMouseEnter={(e) => {
-              e.currentTarget.style.opacity = "0.95";
-              e.currentTarget.style.transform = "scale(1.1)";
+              e.currentTarget.style.opacity = "1";
+              e.currentTarget.style.transform = "scale(1.06)";
             }}
             onMouseLeave={(e) => {
-              e.currentTarget.style.opacity = "0.35";
+              e.currentTarget.style.opacity = "0.95";
               e.currentTarget.style.transform = "scale(1)";
             }}
           >
@@ -102,6 +104,7 @@ export function PerspectiveMarquee({
                 maxWidth: "100%",
                 maxHeight: "100%",
                 transform: item.scale ? `scale(${item.scale})` : undefined,
+                filter: "drop-shadow(0 0 1px rgba(255,255,255,0.22))",
                 transition: "transform 0.3s ease",
               }}
               quality={80}

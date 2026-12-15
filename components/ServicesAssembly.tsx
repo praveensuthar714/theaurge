@@ -2,6 +2,7 @@
 
 import React, { useRef, useEffect } from 'react';
 import { gsap, ScrollTrigger } from '@/lib/scrollEngine';
+import { ConceptToCreation } from './ConceptToCreation';
 import { InteractiveServices } from './InteractiveServices';
 import { WhatWeDoSection } from './WhatWeDoSection';
 
@@ -18,7 +19,12 @@ export const ServicesAssembly: React.FC = () => {
   return (
     <div ref={containerRef} className="relative bg-black w-full overflow-visible -mt-0">
       
-      {/* 4.1 THE ORIGIN STAGE: Services Diagram */}
+      {/* 4.0 FROM CONCEPT TO CREATION */}
+      <div className="relative z-40 pt-0">
+        <ConceptToCreation />
+      </div>
+
+      {/* 4.1 THE ORIGIN STAGE: Services Bento Grid */}
       <div className="relative z-40 pt-0">
         <InteractiveServices />
       </div>

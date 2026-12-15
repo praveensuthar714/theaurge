@@ -9,7 +9,9 @@ export type PortfolioMediaFields = {
   title?: string;
   categoryPath?: string[];
   externalUrl?: string;
-  kind?: 'drive' | 'website';
+  kind?: 'drive' | 'website' | 'design-brand';
+  industry?: string;
+  subCategory?: string;
 };
 
 export const PORTFOLIO_PLACEHOLDER =
@@ -30,7 +32,7 @@ export const PORTFOLIO_PLACEHOLDER =
   );
 
 export function isValidHttpUrl(value: unknown): value is string {
-  return typeof value === 'string' && /^https?:\/\//.test(value);
+  return typeof value === 'string' && /^(\/(?!\/)|https?:\/\/)/.test(value);
 }
 
 export function isVideoMime(mimeType?: string): boolean {

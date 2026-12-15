@@ -85,7 +85,7 @@ export function interleavePortfolioItems(
     return breakConsecutiveRuns(seededShuffle(items, `${seed}:mono`), 2);
   }
 
-  const bucketKeys = [...buckets.keys()].sort((a, b) => a.localeCompare(b));
+  const bucketKeys = seededShuffle([...buckets.keys()].sort((a, b) => a.localeCompare(b)), `${seed}:buckets`);
   const queues = bucketKeys.map((key) => seededShuffle(buckets.get(key)!, `${seed}:${key}`));
 
   const mixed: PortfolioDisplayItem[] = [];
@@ -102,9 +102,9 @@ export function interleavePortfolioItems(
     if (!picked) break;
   }
 
-  return breakConsecutiveRuns(mixed, 2);
+  return breakConsecutiveRuns(mixed, 1);
 }
 
-export function shouldInterleavePortfolioItems(activeSub: string): boolean {
-  return activeSub === 'All';
+export function shouldInterleavePortfolioItems(_activeSub: string): boolean {
+  return true;
 }
