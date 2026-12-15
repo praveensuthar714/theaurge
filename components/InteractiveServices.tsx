@@ -121,17 +121,17 @@ export const InteractiveServices: React.FC = () => {
                 href={service.href}
                 className="group relative flex flex-col justify-between w-full h-full rounded-3xl overflow-hidden bg-[#08080a] border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] hover:border-[#E6FF00]/50 hover:shadow-[0_24px_60px_rgba(0,0,0,0.75)] transition-all duration-500 p-6 md:p-7"
               >
-                {/* Background Image — rich editorial look at rest, dims smoothly on hover */}
+                {/* Background Image — vibrant and lively at rest, dims smoothly on hover */}
                 <div className="absolute inset-0 z-0 overflow-hidden">
                   <NextImage
                     src={service.image}
                     alt={service.title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover object-center opacity-90 group-hover:opacity-20 group-hover:scale-[1.06] transition-all duration-700 ease-out"
+                    className="object-cover object-center opacity-100 group-hover:opacity-25 group-hover:scale-[1.06] transition-all duration-700 ease-out"
                   />
-                  {/* Balanced top & bottom dark scrims for crisp readability */}
-                  <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/15 to-black/70 group-hover:from-black/85 group-hover:to-black/90 transition-all duration-500" />
+                  {/* Light top edge scrim for title contrast without dulling the photo */}
+                  <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/15 group-hover:from-black/80 group-hover:to-black/85 transition-all duration-500" />
                 </div>
 
                 {/* Architectural grid lines revealed on hover */}

@@ -58,12 +58,5 @@ export const TrustedBrands: React.FC = () => {
     </section>
   );
 };
-          duration={25}
-          className="flex items-center"
-        />
-      </div>
-    </section>
-  );
-};
 
 export default TrustedBrands;
